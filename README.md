@@ -21,6 +21,17 @@ never shows admission "chances" as percentages, and the AI chat refuses to answe
 Try it in 2 minutes: open the live app → **Load Persona A** (CGPA 2.5) → see the shortlist → open **Plan B** → paste a
 consultant's promise into **Check** → ask the chat *"What is the deadline for Imperial MSc Computing?"* (it refuses to guess).
 
+### Designed for phone and desktop
+
+MastersPath is built mobile-first, because most students in Pakistan will use it on a phone, and it is just as carefully
+designed for laptops and desktops:
+
+- **Phone (360–390 px):** a bottom navigation bar, program cards, tap targets of at least 44 px, inputs that never zoom,
+  installable as an app (Android APK or "Add to Home Screen") and works offline for saved shortlists.
+- **Desktop:** a top navigation bar, a centred layout with wider reading columns, and the shortlist shown as a
+  comparison table instead of cards. No horizontal scrolling at any width.
+- **Both:** the same data, sources and features; Lighthouse accessibility score 100 and colour contrast of at least 4.5:1.
+
 ## Watch the 2-minute demo
 
 [![MastersPath demo video](docs/video-thumbnail.jpg)](https://youtu.be/bm-QA92K8MQ)
