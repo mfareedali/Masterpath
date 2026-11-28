@@ -168,8 +168,16 @@ Safety rules: nothing is sent without your approval, portal passwords are never 
 
 ### Also coming
 
-- **Live openings feed.** Masters intakes and scholarships that are open right now, around the world, gathered
-  automatically. Each one comes from an official page with its deadline and source, checked like every other fact.
+- **Live openings feed: from seeded to automatic.**
+  - *Today:* our team seeds the programs, intakes and deadlines. Each fact is read from an official page by the
+    ingestion scripts, its quote is checked word for word in code, and a person approves it before it reaches the app.
+  - *Next:* a scheduled cloud job does this by itself. It re-reads the official pages and feeds we already track, finds
+    new Masters intakes and scholarships that are open right now, around the world, and sends each one through the same
+    checks. It reads pages directly (fast, cheap, and polite to university sites); a real browser in the cloud is used
+    only for pages that load their text with JavaScript. It respects `robots.txt`, never gets around bot checks, and
+    a person still approves anything new before students see it.
+  - This builds on what already exists: the ingestion scripts in `scripts/`, the Playwright fallback in
+    `src/lib/net/render-fetch.ts` and the weekly re-verify workflow.
 - **More programs and fields.** More universities and countries, and fields beyond Computer Science, Data Science,
   Software Engineering and Electrical Engineering.
 - **Urdu.** The whole app in Urdu, reviewed by fluent speakers before release.
