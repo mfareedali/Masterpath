@@ -15,6 +15,7 @@ never shows admission "chances" as percentages, and the AI chat refuses to answe
 | **Live app** | https://masterpath-six.vercel.app |
 | **Download the Android app (APK)** | https://masterpath-six.vercel.app/download (direct file: [MastersPath.apk](https://masterpath-six.vercel.app/download/MastersPath.apk)) |
 | **2-minute demo video** | https://youtu.be/bm-QA92K8MQ |
+| **Grand Finale slides** | [PDF](docs/MastersPath_Grand_Finale.pdf) · [PowerPoint](docs/MastersPath_Grand_Finale.pptx) |
 | **Source code** | https://github.com/mfareedali/Masterpath |
 
 Try it in 2 minutes: open the live app → **Load Persona A** (CGPA 2.5) → see the shortlist → open **Plan B** → paste a
@@ -169,7 +170,7 @@ src/app/                 screens (App Router) and API routes
 scripts/                 seed validator, ingestion, link checker, snippet verifier, Supabase seeding
 supabase/migrations/     schema, RLS, evidence views, ranking functions, seed
 android/                 Android wrapper app source and build script (APK served from public/download/)
-docs/                    demo script, video script, slide outline, screenshots
+docs/                    Grand Finale slides (PDF + PPTX), demo and video scripts, screenshots
 src/lib/queries.ts       typed Supabase queries (rankings, program + facts, profile, strengths, reports)
 src/types/supabase.ts    generated database types
 DECISIONS.md             every judgement call made while building, and how to undo it
