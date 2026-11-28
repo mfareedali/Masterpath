@@ -148,6 +148,39 @@ cp android/out/MastersPath.apk public/download/MastersPath.apk
 The first build creates a signing key at `~/.masterspath-android.jks` (password in `~/.masterspath-android.jks.pass`).
 Keep both safe and never commit them: updates must be signed with the same key to install over an earlier version.
 
+## Future plans
+
+Not built yet. Every new feature follows the same rules as today: facts come from official pages with a source, a quote
+and a date; code decides; the AI explains; and nothing is ever guessed.
+
+### Auto-apply: prepare once, apply everywhere
+
+| Step | What it will do |
+| --- | --- |
+| **1. Profile** | Grades, tests and field of study, entered once and reused for every application. |
+| **2. Document vault** | Transcripts, degree, IELTS, CV, SOP and recommendation letters, stored encrypted. |
+| **3. Checklist** | Built from each program's verified requirements; flags what is missing before you start. |
+| **4. Fill the portal** | Fills each university's application form from your profile, with the right files attached. |
+| **5. You approve** | Nothing is submitted without your explicit approval. |
+| **6. Track** | One place for every application, deadline and offer. |
+
+Safety rules: nothing is sent without your approval, portal passwords are never stored, and documents are stored encrypted.
+
+### Also coming
+
+- **Live openings feed.** Masters intakes and scholarships that are open right now, around the world, gathered
+  automatically. Each one comes from an official page with its deadline and source, checked like every other fact.
+- **More programs and fields.** More universities and countries, and fields beyond Computer Science, Data Science,
+  Software Engineering and Electrical Engineering.
+- **Urdu.** The whole app in Urdu, reviewed by fluent speakers before release.
+- **CV Tailor.** Code checks your CV first (length, missing sections, each program's own limits); then the AI suggests how
+  to present what is already in your CV for one program. It never invents experience, asks for consent first, and
+  deletes your CV when the session ends.
+- **Play Store release** of the Android app.
+
+See also the in-app [Roadmap](https://masterpath-six.vercel.app/roadmap) and slides 12–13 of the
+[Grand Finale deck](docs/MastersPath_Grand_Finale.pdf).
+
 ## Contribute data (the most valuable thing you can do)
 
 Read [CONTRIBUTING.md](./CONTRIBUTING.md). In short: every value needs an **official** `source_url` and an `evidence_snippet`
