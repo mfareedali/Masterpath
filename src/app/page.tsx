@@ -5,6 +5,7 @@
  */
 import Link from 'next/link';
 import { getDataset, getFieldsWithPrograms } from '@/lib/data';
+import { DemoVideoCard } from '@/components/demo/demo-video';
 import { LoadPersonaButtons } from '@/components/demo/load-persona';
 import { FaqList } from '@/components/home/faq';
 import { Hero, UniversityMarquee } from '@/components/home/hero';
@@ -55,6 +56,13 @@ export default async function Home() {
       </section>
 
       <UniversityMarquee names={universityNames} />
+
+      <section id="demo" aria-labelledby="home-video" className="scroll-mt-20 space-y-5">
+        <SectionHeading id="home-video" eyebrow="Demo" title="See it in 2 minutes" intro="A real walk-through of the app, start to finish." />
+        <div className="mx-auto max-w-2xl">
+          <DemoVideoCard />
+        </div>
+      </section>
 
       <section aria-labelledby="home-more" className="space-y-5">
         <SectionHeading

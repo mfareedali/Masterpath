@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { DemoVideoCard } from '@/components/demo/demo-video';
 import { Callout, Card, PageHeader } from '@/components/ui/card';
 
 export const metadata: Metadata = {
@@ -46,6 +47,10 @@ export default function DownloadPage() {
           “Install app”. It works like the APK and keeps your saved shortlist offline.
         </p>
       </Card>
+
+      <section aria-label="Demo video">
+        <DemoVideoCard compact />
+      </section>
 
       <Callout tone="neutral">
         The app opens the same MastersPath website, so every fact, source and update is the same. It is not on the Play

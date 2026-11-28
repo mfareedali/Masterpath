@@ -57,6 +57,7 @@ function SiteFooter() {
           <li><Link href="/account" className="inline-flex min-h-tap items-center">Your data</Link></li>
           <li><Link href="/roadmap" className="inline-flex min-h-tap items-center">Roadmap</Link></li>
           <li><Link href="/download" className="inline-flex min-h-tap items-center">Download the app</Link></li>
+          <li><a href="https://youtu.be/bm-QA92K8MQ" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-tap items-center">Demo video</a></li>
         </ul>
       </div>
     </footer>
